@@ -9,6 +9,11 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
 
   <!-- Add your libraries' stylesheet links here -->
+  <!-- Library 1: Hover.css -->
+  <link href="node_modules/hover.css/css/hover-min.css" rel="stylesheet">
+  <!-- Library 2: AOS (Animate On Scroll) -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
 
   <!-- Your own styles stay last -->
   <link rel="stylesheet" href="css/style.css">
@@ -16,7 +21,7 @@
 <body>
 
   <header class="hero text-center text-light">
-    <div class="container py-5">
+    <div class="container py-5" data-aos="fade-up" data-aos-duration="750">
       <p class="eyebrow mb-2">Fridays, June to September</p>
 
       <h1 class="display-4 fw-bold mb-3">
@@ -25,8 +30,8 @@
 
       <p class="lead mb-4">Local food, makers and music on the waterfront, 6 pm to midnight.</p>
 
-      <a href="#" class="btn btn-warning btn-lg me-2">See the vendors</a>
-      <a href="#" class="btn btn-outline-light btn-lg">Plan your visit</a>
+      <a href="#" class="btn btn-warning btn-lg me-2" data-aos="flip-left" data-aos-delay="250">See the vendors</a>
+      <a href="#" class="btn btn-outline-light btn-lg" data-aos="flip-right" data-aos-delay="500">Plan your visit</a>
     </div>
   </header>
 
@@ -36,7 +41,7 @@
         <h2 class="text-center mb-5">What you'll find</h2>
 
         <div class="row g-4">
-          <div class="col-md-4">
+          <div class="col-md-4 hvr-float">
             <article class="card h-100 text-center">
               <div class="card-body p-4">
                 <h3 class="h5">Street food</h3>
@@ -44,7 +49,7 @@
               </div>
             </article>
           </div>
-          <div class="col-md-4">
+          <div class="col-md-4 hvr-float">
             <article class="card h-100 text-center">
               <div class="card-body p-4">
                 <h3 class="h5">Local makers</h3>
@@ -52,7 +57,7 @@
               </div>
             </article>
           </div>
-          <div class="col-md-4">
+          <div class="col-md-4 hvr-float">
             <article class="card h-100 text-center">
               <div class="card-body p-4">
                 <h3 class="h5">Live music</h3>
@@ -93,8 +98,11 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
   <!-- Add your libraries' scripts here -->
-
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
   <!-- Add any setup code your libraries need here, after their scripts -->
+  <script>
+    AOS.init();
+  </script>
 
 </body>
 </html>
